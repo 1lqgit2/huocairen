@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c3df1fcaa65b21b4b9875de14ce3fbb9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Particles/VFX_NukeExplosionFire.prefab
+  uploadId: 861686

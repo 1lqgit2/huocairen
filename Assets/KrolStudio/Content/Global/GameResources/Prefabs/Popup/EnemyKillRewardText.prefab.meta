@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d69b227d199c20343ad7189b6c5f79fc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Popup/EnemyKillRewardText.prefab
+  uploadId: 861686

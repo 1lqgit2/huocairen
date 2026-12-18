@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3b9161edba9968c48bd058067ad18c84
+timeCreated: 1455889825
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Particles/FireEffect/VFX_FireLight.prefab
+  uploadId: 861686

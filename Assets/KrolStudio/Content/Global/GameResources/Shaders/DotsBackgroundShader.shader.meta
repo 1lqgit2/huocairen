@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5a6e22b007493e2449e6ef666ba22d7a
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Shaders/DotsBackgroundShader.shader
+  uploadId: 861686

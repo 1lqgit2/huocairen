@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 551226dad8d5696429b35adf6c31b03d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Turret/AC_Turret.controller
+  uploadId: 861686

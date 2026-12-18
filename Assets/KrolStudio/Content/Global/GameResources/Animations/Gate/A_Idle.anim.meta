@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4ded7dfcb1bd62747941dd2eabfbdd14
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Gate/A_Idle.anim
+  uploadId: 861686

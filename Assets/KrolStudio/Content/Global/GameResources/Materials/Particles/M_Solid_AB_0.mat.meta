@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: c6e0dd5d1237b434587b7fea2c93c633
+timeCreated: 1753382857
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/Particles/M_Solid_AB_0.mat
+  uploadId: 861686

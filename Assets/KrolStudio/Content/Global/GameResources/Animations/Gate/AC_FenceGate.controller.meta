@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fc5612c02c2dae84898cd43dcb8842cf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Gate/AC_FenceGate.controller
+  uploadId: 861686

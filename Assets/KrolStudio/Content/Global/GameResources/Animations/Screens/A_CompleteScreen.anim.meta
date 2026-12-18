@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 22f406cc504d3da46ab530b1fdb2e901
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Screens/A_CompleteScreen.anim
+  uploadId: 861686

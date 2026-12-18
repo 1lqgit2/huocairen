@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 7217c454c30c976439f6df93cd87219a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/Scripts/Runtime/Infrastructure/States/EnemyStateMachine/EnemyChaseState.cs
+  uploadId: 861686

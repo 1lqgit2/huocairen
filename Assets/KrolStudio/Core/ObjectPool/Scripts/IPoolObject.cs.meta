@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ced71d709108f664b923f605868b7e98
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/Scripts/Runtime/Infrastructure/ObjectPool/IPoolObject.cs
+  uploadId: 861686

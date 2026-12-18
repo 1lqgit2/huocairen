@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c152fce6599012d45bfae167d68fbeff
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/M_ColorMat.mat
+  uploadId: 861686

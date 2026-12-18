@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5885e2f2f5819544780e780e3cd14e9f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/AimTutorial/A_Aim.anim
+  uploadId: 861686

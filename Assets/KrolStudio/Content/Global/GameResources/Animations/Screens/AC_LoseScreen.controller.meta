@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 12efe2b08267ead48b5baa1c27843b84
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Screens/AC_LoseScreen.controller
+  uploadId: 861686

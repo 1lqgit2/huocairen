@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 9dea1737cb30e924586386dda88cce1a
+timeCreated: 1757546036
+licenseType: Store
+PrefabImporter:
+  externalObjects: {}
+  addedObjectFileIDs: 
+  isPrefabVariant: 0
+  variantParentGUID: 00000000000000000000000000000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Particles/VFX_SplatBlack.prefab
+  uploadId: 861686

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5a0a4489fcc418f47966066442be1f1b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Tentacle/A_Tentacle_Death.anim
+  uploadId: 861686

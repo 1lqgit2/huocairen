@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 008a1181a0dc940479291422f73dfe2c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/TapToStartText/A_TapToStart.anim
+  uploadId: 861686

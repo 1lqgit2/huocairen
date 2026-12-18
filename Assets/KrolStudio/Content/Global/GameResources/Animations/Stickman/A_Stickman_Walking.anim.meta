@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 82106f5eb20a33b4cb08781f008e5c68
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Stickman/A_Stickman_Walking.anim
+  uploadId: 861686

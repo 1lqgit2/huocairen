@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3a7c417634a16d74c80a2e4b1de0b606
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Stickman/AC_StickmanGraphics.controller
+  uploadId: 861686

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b3967e4e80d65554580a4dfd092599fe
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Curtain/AC_Curtain.controller
+  uploadId: 861686

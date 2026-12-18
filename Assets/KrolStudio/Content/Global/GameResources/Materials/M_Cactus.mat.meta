@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e7c837a2330bcf443bac1cf2c9ce1ee2
+timeCreated: 1756282567
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/M_Cactus.mat
+  uploadId: 861686

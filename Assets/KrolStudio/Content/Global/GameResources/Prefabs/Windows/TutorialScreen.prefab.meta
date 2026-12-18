@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 231da4018f4a1b24ab20728091c84ffc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Windows/TutorialScreen.prefab
+  uploadId: 861686

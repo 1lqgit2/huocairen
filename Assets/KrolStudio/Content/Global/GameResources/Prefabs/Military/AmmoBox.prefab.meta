@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 52388f28004cd5447a31cee7e42b8947
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Military/AmmoBox.prefab
+  uploadId: 861686

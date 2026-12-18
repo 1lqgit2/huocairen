@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8be86750279387d4b833c1a7041323dd
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/Scripts/Runtime/Infrastructure/States/EnemyStateMachine/EnemyDeadState.cs
+  uploadId: 861686

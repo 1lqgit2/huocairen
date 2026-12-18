@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2a69519bccb883a43a662fffc0071a0d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/UI/RocketLaunchFailureText.prefab
+  uploadId: 861686

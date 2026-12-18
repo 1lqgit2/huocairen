@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 45022dcad392aef4ca9247cdca4b97c8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/M_CenterFocus.mat
+  uploadId: 861686

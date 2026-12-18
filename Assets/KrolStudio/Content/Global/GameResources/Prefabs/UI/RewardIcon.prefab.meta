@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: df1402a35783ba444acf30030f2d0530
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/UI/RewardIcon.prefab
+  uploadId: 861686

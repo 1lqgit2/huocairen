@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1fff779714ae7bd48b2ab3db966ace88
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Tutorial/A_HandMove.anim
+  uploadId: 861686

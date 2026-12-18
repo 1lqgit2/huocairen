@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 006c1efe02579504a942f88ec5a474c1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Turret/A_TurretFire.anim
+  uploadId: 861686

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 888c17e8d23281e46b5800b07d63f29f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Windows/FailScreen.prefab
+  uploadId: 861686

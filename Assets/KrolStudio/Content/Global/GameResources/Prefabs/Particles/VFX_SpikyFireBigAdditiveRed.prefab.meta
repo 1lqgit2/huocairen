@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7903c494b92b2414da9913b28681d89c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Particles/VFX_SpikyFireBigAdditiveRed.prefab
+  uploadId: 861686

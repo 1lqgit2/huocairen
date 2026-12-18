@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cda124b71cf4bed4cb4e09f9ed97f29c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Tentacle/AC_Tentacle.controller
+  uploadId: 861686

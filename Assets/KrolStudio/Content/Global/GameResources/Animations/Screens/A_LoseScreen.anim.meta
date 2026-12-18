@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4c0a2ee50cca2b54c8410cd3fa8de9f1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Screens/A_LoseScreen.anim
+  uploadId: 861686

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c08001b255f8fb844a72e6c614d191c9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/M_WhiteFlash.mat
+  uploadId: 861686

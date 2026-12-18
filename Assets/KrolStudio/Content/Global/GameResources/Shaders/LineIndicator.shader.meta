@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3e3ec3199650ce04eaf72651c56738d7
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Shaders/LineIndicator.shader
+  uploadId: 861686

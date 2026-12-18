@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b2d358221bc67d74f9e3089bc3ddbcbb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/M_Firework.mat
+  uploadId: 861686

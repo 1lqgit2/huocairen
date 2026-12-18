@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: ff66b2bb27852164383859d5021ada04
+timeCreated: 1753382857
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/Particles/M_PolySprite_ADD.mat
+  uploadId: 861686

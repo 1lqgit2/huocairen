@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 043f2374bf608b5498a1666d894ca102
+timeCreated: 1757546026
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/Particles/M_Splat_Circle_AB.mat
+  uploadId: 861686

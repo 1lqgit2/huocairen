@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1129f6d036683844096673d36c5ef2ce
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Tutorial/A_HandRelease.anim
+  uploadId: 861686

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 03582e8d7d11f354e8a3108a703a9f5c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/Curtain/A_CurtainText.anim
+  uploadId: 861686

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f4c14e49746c0b54daf8dd96a5529a11
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/PlayerPart/M_GreenMat.mat
+  uploadId: 861686

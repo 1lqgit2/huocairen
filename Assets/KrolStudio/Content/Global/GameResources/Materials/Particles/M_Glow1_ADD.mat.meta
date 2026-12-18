@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5258c15ec9208ba479eac4c962b0f6bf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Materials/Particles/M_Glow1_ADD.mat
+  uploadId: 861686

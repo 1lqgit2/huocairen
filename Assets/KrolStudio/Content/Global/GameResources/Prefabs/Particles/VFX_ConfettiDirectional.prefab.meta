@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: aaaadabb745c8c44c8e55b3ede5d072d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Prefabs/Particles/VFX_ConfettiDirectional.prefab
+  uploadId: 861686

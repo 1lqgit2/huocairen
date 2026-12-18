@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 83f9732a002aacd44b8126b052a65be4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Animations/AimTutorial/AC_Aim.controller
+  uploadId: 861686

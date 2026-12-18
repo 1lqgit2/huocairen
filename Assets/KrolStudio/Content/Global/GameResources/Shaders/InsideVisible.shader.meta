@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4762519a1a6a39245b46efefaa6f9a4f
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 339078
+  packageName: Swipe Gunner | Template
+  packageVersion: 1.1.0
+  assetPath: Assets/KrolStudio/SwipeGunner/StaticAssets/Shaders/InsideVisible.shader
+  uploadId: 861686

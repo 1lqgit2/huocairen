@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/KrolStudio/Content/Global/GameResources/Scenes/BootstrapScene.unity
+    guid: 116e91870e5b7e04a8d4d35eeebc8dc2
+  - enabled: 0
+    path: Assets/KrolStudio/Content/Global/GameResources/Scenes/GameplayScene.unity
+    guid: f8273c2d4665fda46970d370babe71bf
+  - enabled: 0
+    path: Assets/KrolStudio/Content/Global/GameResources/Scenes/GlobalScene.unity
+    guid: 2b4ca8b323fd6a14a8c5e7b1bd883643
+  - enabled: 0
+    path: Assets/KrolStudio/Content/Global/GameResources/Scenes/UIScene.unity
+    guid: ed66629acdd25754ab506f98c5bb9025
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 9278f55bddb001b4da06dc48bd5dc656, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 1fcf78dc3a7fea84cb65a01afb103d39, type: 3}
